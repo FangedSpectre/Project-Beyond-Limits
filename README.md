@@ -46,3 +46,13 @@ This is an independent concept. No institutional backing, funding, clinical vali
 ## Confidentiality
 
 Do not add the private owner's legal name, personal contact details, home/location information, private correspondence, health records, or identifying stories without explicit, item-specific approval. Use project-branded contact channels only when supplied and approved.
+
+## Support and sister projects
+
+This is an independent, unfunded research project — not a nonprofit, and support is never tax-deductible.
+
+- **Store:** [HouseholdLogistics.us](https://householdlogistics.us) — 10% of every purchase supports this research mission.
+- **Household Logistics (public HQ):** [github.com/FangedSpectre/HouseholdLogistics](https://github.com/FangedSpectre/HouseholdLogistics)
+- **The Hive-Mind:** [github.com/FangedSpectre/The-Hive-Mind](https://github.com/FangedSpectre/The-Hive-Mind) — the three houses, connected not merged.
+- **Support links:** see FUNDING.yml in this repository.
+
