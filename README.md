@@ -1,5 +1,10 @@
 # Beyond the Limits
 
+![Status](https://img.shields.io/badge/status-independent%20research%20concept-blue)
+![Funding](https://img.shields.io/badge/funding-unfunded-lightgrey)
+![Nonprofit](https://img.shields.io/badge/nonprofit-no-red)
+
+
 **Project:** Beyond the Limits  
 **Focus:** Symbiotic AI for communication, accessibility, and independence  
 **Status:** Independent research and development concept  
